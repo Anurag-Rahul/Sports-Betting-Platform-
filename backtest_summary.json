@@ -1,0 +1,16 @@
+{
+  "total_matches": 1700,
+  "total_pnl": 43346.79249165494,
+  "total_volume": 1765474.6219947962,
+  "total_costs": 312136.3330549602,
+  "roi": 2.46,
+  "sharpe_ratio": 0.27689607504131786,
+  "win_rate": 64.3529411764706,
+  "num_wins": 1094,
+  "num_losses": 606,
+  "avg_win": 557.1451894845654,
+  "avg_loss": -934.2740013274909,
+  "max_drawdown": -58164.287661402195,
+  "profit_factor": 1.0765614374858457,
+  "sharp_money_rate": 62.83
+}
